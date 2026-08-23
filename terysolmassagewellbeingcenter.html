@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Terysol Massage &amp; Wellbeing Center · Masajes y bienestar en San Antonio · Ibiza</title>
+<meta name="description" content="Masajes en San Antonio, Ibiza: relajante, deportivo, tejido profundo y rituales del mundo. También a domicilio en villas y barcos. Abiertos los 7 días, 11:00-20:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* === PALETA: centro de masajes y bienestar — lino cálido + salvia (calma y naturaleza) === */
+    --bg:#f8f5ef;        /* fondo lino cálido */
+    --ink:#262420;       /* texto */
+    --muted:#726c5f;     /* texto secundario */
+    --card:#ffffff;      /* tarjetas */
+    --accent:#5f7a54;    /* salvia — calma, bienestar, naturaleza */
+    --accent-ink:#ffffff;/* texto sobre accent */
+    --line:rgba(38,36,32,.10);
+    --radius:18px;
+    --shadow:0 10px 30px rgba(38,36,32,.08);
+    --wa:#25D366;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.display{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1.1;margin:0}
+  p{margin:0}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid transparent;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;cursor:pointer;white-space:nowrap}
+  .btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+  .btn-wa{background:var(--wa);color:#fff}
+  .btn svg{width:18px;height:18px;flex:none}
+  .eyebrow{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:14px}
+  section{padding:88px 0}
+  .section-head{max-width:640px;margin-bottom:44px}
+  .section-head h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+  .section-head p{color:var(--muted);font-size:17px}
+
+  /* Barra "web de muestra" (ventas) */
+  .demo-bar{position:sticky;top:0;z-index:60;background:var(--ink);color:#fff;font-size:13px;padding:9px 0;text-align:center}
+  .demo-bar .wrap{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap}
+  .demo-bar a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+  .demo-bar button{background:transparent;border:0;color:#fff;opacity:.7;cursor:pointer;font-size:16px;line-height:1}
+
+  /* Nav */
+  header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+  body.has-bar header{top:37px}
+  nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:Fraunces,serif;font-size:22px;font-weight:600}
+  .brand .mark{width:38px;height:38px;border-radius:12px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:18px;font-weight:600;font-family:Fraunces,serif}
+  .nav-links{display:flex;gap:26px;font-weight:600;font-size:14px}
+  .nav-links a{opacity:.8}.nav-links a:hover{opacity:1}
+  .nav-cta{display:flex;align-items:center;gap:10px}
+  .lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card)}
+  .lang button{border:0;background:transparent;font:inherit;font-weight:700;font-size:12px;padding:6px 10px;border-radius:999px;cursor:pointer;color:var(--muted)}
+  .lang button.on{background:var(--ink);color:#fff}
+  @media (max-width:860px){.nav-links{display:none}}
+  @media (max-width:640px){.nav-cta .btn{display:none}nav{height:64px}.brand{font-size:19px}}
+  html,body{overflow-x:hidden}
+
+  /* Hero */
+  .hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:#fff;isolation:isolate;padding:0}
+  .hero .bg{position:absolute;inset:0;z-index:-2;object-fit:cover;width:100%;height:100%}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.25) 45%,rgba(0,0,0,.72) 100%)}
+  .hero .wrap{padding:120px 0 64px}
+  .hero h1{font-size:clamp(40px,7vw,84px);font-weight:500;max-width:14ch;text-wrap:balance}
+  .hero p.lead{font-size:clamp(17px,2vw,21px);max-width:56ch;margin:20px 0 30px;opacity:.94}
+  .hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+  .hero .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:22px}
+  .hero .pill .star{color:#ffd166}
+
+  /* Franja de datos rápidos */
+  .quick{background:var(--ink);color:#fff}
+  .quick .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0}
+  .quick div{padding:22px 24px;border-right:1px solid rgba(255,255,255,.12);display:flex;gap:12px;align-items:center;font-size:14px}
+  .quick div:last-child{border-right:0}
+  .quick svg{width:20px;height:20px;opacity:.9;flex:none}
+  .quick b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.65;font-weight:700}
+  @media (max-width:700px){.quick div{border-right:0;border-bottom:1px solid rgba(255,255,255,.12)}}
+
+  /* Sobre */
+  .about .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .about img{border-radius:var(--radius);aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:var(--shadow)}
+  .about h2{font-size:clamp(30px,4vw,46px);margin-bottom:18px}
+  .about p{color:var(--muted);font-size:17px;margin-bottom:14px}
+  .about .facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+  .about .facts div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .about .facts strong{font-family:Fraunces,serif;font-size:26px;display:block;color:var(--accent)}
+  .about .facts span{font-size:13px;color:var(--muted)}
+  @media (max-width:860px){.about .grid{grid-template-columns:1fr}}
+
+  /* Oferta / servicios / carta */
+  .offer{background:var(--card)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+  .card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:10px;transition:transform .15s ease,box-shadow .15s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .card .ico{width:44px;height:44px;border-radius:12px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;margin-bottom:6px}
+  .card .ico svg{width:22px;height:22px}
+  .card h3{font-size:22px}
+  .card p{color:var(--muted);font-size:15px}
+  .card .price{margin-top:auto;font-weight:700;color:var(--accent);font-size:14px}
+  .note{font-size:13px;color:var(--muted);margin-top:18px}
+
+  /* Galería */
+  .gallery .grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+  .gallery img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+  .gallery .big{grid-column:span 2;grid-row:span 2}
+  @media (max-width:860px){.gallery .grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}}
+
+  /* Reseñas */
+  .reviews{background:var(--ink);color:#fff}
+  .reviews .eyebrow{color:#ffd166}
+  .reviews .section-head p{color:rgba(255,255,255,.72)}
+  .rating{display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:22px 26px;margin-bottom:26px;flex-wrap:wrap}
+  .rating .num{font-family:Fraunces,serif;font-size:56px;line-height:1}
+  .rating .stars{color:#ffd166;font-size:22px;letter-spacing:2px}
+  .rating small{display:block;color:rgba(255,255,255,.7);font-size:13px}
+  .rating .g{margin-left:auto;font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px}
+  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .quote{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:24px;font-size:15px}
+  .quote .stars{color:#ffd166;margin-bottom:10px;font-size:14px}
+  .quote footer{margin-top:14px;font-size:13px;color:rgba(255,255,255,.65)}
+
+  /* Ubicación y contacto */
+  .visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+  .visit iframe{width:100%;height:100%;min-height:380px;border:0;border-radius:var(--radius);filter:saturate(.9)}
+  .visit .info{display:flex;flex-direction:column;gap:18px}
+  .visit .row{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+  .visit .row svg{width:20px;height:20px;color:var(--accent);flex:none;margin-top:2px}
+  .visit .row b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:2px}
+  .visit .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+  @media (max-width:860px){.visit .grid{grid-template-columns:1fr}}
+
+  /* CTA final */
+  .cta{background:var(--accent);color:var(--accent-ink);text-align:center}
+  .cta h2{font-size:clamp(30px,4.5vw,52px);margin-bottom:14px}
+  .cta p{opacity:.9;font-size:18px;margin-bottom:28px}
+  .cta .btn-primary{background:#fff;color:var(--accent)}
+
+  footer.site{padding:36px 0;font-size:13px;color:var(--muted)}
+  footer.site .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  footer.site .made{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+  footer.site .made a{color:var(--accent);font-weight:700}
+
+  /* WhatsApp flotante */
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:70;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+  .wa-float svg{width:28px;height:28px;fill:#fff}
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body class="has-bar">
+
+<!-- ====== BARRA DE VENTA (no quitar): identifica esto como web de muestra ====== -->
+<div class="demo-bar" id="demoBar">
+  <div class="wrap">
+    <span data-en="Sample website made for Terysol Massage &amp; Wellbeing Center by Janos Buzas · like it? Let's make it real.">Web de muestra hecha para Terysol Massage &amp; Wellbeing Center por Janos Buzas · ¿Te gusta? La hacemos realidad.</span>
+    <a href="mailto:janosbuzasibz@gmail.com?subject=Me%20interesa%20la%20web%20de%20Terysol%20Massage%20%26%20Wellbeing%20Center" data-en="Email Janos">Escribir a Janos</a>
+    <button aria-label="Cerrar" onclick="document.body.classList.remove('has-bar');this.parentElement.parentElement.remove()">×</button>
+  </div>
+</div>
+
+<header>
+  <nav class="wrap">
+    <a href="#top" class="brand"><span class="mark">T</span>Terysol</a>
+    <div class="nav-links">
+      <a href="#sobre" data-en="About">Nosotros</a>
+      <a href="#oferta" data-en="Services">Servicios</a>
+      <a href="#galeria" data-en="Gallery">Galería</a>
+      <a href="#resenas" data-en="Reviews">Reseñas</a>
+      <a href="#visita" data-en="Find us">Dónde estamos</a>
+    </div>
+    <div class="nav-cta">
+      <div class="lang" role="group" aria-label="Idioma">
+        <button class="on" onclick="setLang('es')">ES</button><button onclick="setLang('en')">EN</button>
+      </div>
+      <a class="btn btn-primary" href="https://wa.me/34603211130" data-en="Book on WhatsApp">Reserva por WhatsApp</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- ====== HERO ====== -->
+  <section class="hero">
+    <img class="bg" src="https://images.unsplash.com/photo-1639162906614-0603b0ae95fd?w=1800&q=75&auto=format&fit=crop" alt="Terysol Massage &amp; Wellbeing Center en Ibiza">
+    <div class="wrap">
+      <span class="pill"><span class="star">★</span> <span data-en="4.8★ · 163 reviews on Ibiza Spotlight">4.8★ · 163 reseñas en Ibiza Spotlight</span></span>
+      <h1 data-en="Expert massage, wherever you are in Ibiza">Masaje experto, donde tú estés en Ibiza</h1>
+      <p class="lead" data-en="Sonya Dafinova and her team have spent more than 20 years easing bodies tired out by sun, boats and work. Relaxing, sports, deep tissue, lymphatic drainage or massages from around the world: you choose, at our San Antonio centre or wherever you are.">Sonya Dafinova y su equipo llevan más de 20 años cuidando cuerpos cansados de sol, barco y trabajo. Relajante, deportivo, tejido profundo, drenaje linfático o rituales del mundo: tú eliges, en nuestro centro de San Antonio o donde estés.</p>
+      <div class="actions">
+        <a class="btn btn-wa" href="https://wa.me/34603211130"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4.1c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg><span data-en="WhatsApp us">Escríbenos por WhatsApp</span></a>
+        <a class="btn btn-ghost" style="border-color:rgba(255,255,255,.5);color:#fff" href="#oferta" data-en="See services">Ver servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== DATOS RÁPIDOS ====== -->
+  <div class="quick">
+    <div class="wrap">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b data-en="Location">Dónde</b>San Antonio, Ibiza</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b data-en="Hours">Horario</b><span data-en="Monday to Sunday, 11:00-20:00">Lunes a domingo, 11:00-20:00</span></span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2Z"/></svg><span><b data-en="Phone">Teléfono</b>+34 603 211 130</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.7 1.5 6.8L12 17l-6.1 3.5 1.5-6.8L2.2 9l6.9-.7Z"/></svg><span><b data-en="Ibiza Spotlight rating">Valoración</b>4.8/5 (163 reseñas)</span></div>
+    </div>
+  </div>
+
+  <!-- ====== SOBRE ====== -->
+  <section class="about" id="sobre">
+    <div class="wrap grid">
+      <div class="reveal">
+        <span class="eyebrow" data-en="About us">Sobre nosotros</span>
+        <h2 data-en="Over 20 years caring for wellbeing in Ibiza">Más de 20 años cuidando el bienestar en Ibiza</h2>
+        <p data-en="Terysol Massage &amp; Wellbeing Center is run by Sonya Dafinova, a therapist with more than 20 years of experience in massage and wellbeing. In San Antonio we welcome residents and visitors every day who are looking for one simple thing: expert hands that listen to the body and know what it needs.">Terysol Massage &amp; Wellbeing Center está dirigido por Sonya Dafinova, terapeuta con más de 20 años de experiencia en masaje y bienestar. En San Antonio recibimos cada día a residentes y visitantes que buscan algo muy concreto: que alguien con manos expertas les escuche el cuerpo y sepa qué necesita.</p>
+        <p data-en="We work with more than ten different techniques — from relaxing massage to Ayurvedic or Thai — and we travel to villas and boats across the island. We're open seven days a week, from 11am to 8pm, so you can fit your session in whenever suits you.">Trabajamos con más de diez técnicas distintas —desde el masaje relajante hasta el ayurvédico o el thai— y nos desplazamos a villas y barcos por toda la isla. Abrimos los siete días de la semana, de 11:00 a 20:00, para que encajes tu sesión cuando te venga bien.</p>
+        <div class="facts">
+          <div><strong>20+</strong><span data-en="years of experience from Sonya Dafinova">años de experiencia de Sonya Dafinova</span></div>
+          <div><strong>4.8/5</strong><span data-en="on Ibiza Spotlight (163 reviews)">en Ibiza Spotlight (163 reseñas)</span></div>
+        </div>
+      </div>
+      <img class="reveal" src="https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?w=1000&q=70&auto=format&fit=crop" alt="Terysol Massage &amp; Wellbeing Center">
+    </div>
+  </section>
+
+  <!-- ====== OFERTA / CARTA / SERVICIOS ====== -->
+  <section class="offer" id="oferta">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-en="Services">Servicios</span>
+        <h2 data-en="Find your massage">Encuentra tu masaje</h2>
+        <p data-en="A selection of what our clients ask for most. Tell us how you're feeling and we'll recommend the session that suits you best.">Una selección de lo que más piden nuestros clientes. Cuéntanos cómo te sientes y te recomendamos la sesión que mejor te vaya.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-4 4-7 8-7 12a7 7 0 0 0 14 0c0-4-3-8-7-12Z"/></svg></div><h3 data-en="Relaxing &amp; anti-stress">Relajante y anti-estrés</h3><p data-en="To really switch off: gentle pressure, a slow rhythm and warm oils. Perfect after a flight or a long week.">Para desconectar de verdad: presión suave, ritmo lento y aceites cálidos. Ideal después de un vuelo o una semana larga.</p></article>
+        <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></div><h3 data-en="Sports &amp; deep tissue">Deportivo y tejido profundo</h3><p data-en="Deep, focused work for tight muscles, with lymphatic drainage or reflexology if you need it.">Trabajo en profundidad para músculos cargados, con drenaje linfático o reflexología si lo necesitas.</p></article>
+        <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 4 5.7 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.7-4-9s1.5-6.5 4-9Z"/></svg></div><h3 data-en="Rituals from around the world">Rituales del mundo</h3><p data-en="Indian head massage, Thai, Hawaiian or Ayurvedic: traditional techniques for every kind of tiredness.">Masaje indio de cabeza, thai, hawaiano o ayurvédico: técnicas tradicionales para cada tipo de cansancio.</p></article>
+        <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h3v-6h6v6h3a1 1 0 0 0 1-1v-9"/></svg></div><h3 data-en="In-villa &amp; on board">A domicilio: villas y barcos</h3><p data-en="We bring the table to you. Home visits to villas and boats all over Ibiza, by appointment.">Llevamos la camilla donde estés. Servicio a domicilio en villas y embarcaciones por toda Ibiza, con cita previa.</p></article>
+      </div>
+      <p class="note" data-en="These are examples of the treatments we usually offer; we'll tailor your session to what you need and confirm price and duration on WhatsApp.">Estos son ejemplos de los tratamientos que solemos hacer; en tu cita ajustamos la sesión a lo que necesites y te confirmamos precio y duración por WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- ====== GALERÍA ====== -->
+  <section class="gallery" id="galeria">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-en="Gallery">Galería</span>
+        <h2 data-en="A look inside">Un vistazo al centro</h2>
+        <p data-en="Sample photos — we'll replace them with your own.">Fotos de muestra: las sustituimos por las tuyas.</p>
+      </div>
+      <div class="grid">
+        <img class="big" src="https://images.unsplash.com/photo-1696841212541-449ca29397cc?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1666101004887-10cd560c249d?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== RESEÑAS ====== -->
+  <section class="reviews" id="resenas">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-en="Reviews">Reseñas</span>
+        <h2 data-en="What people say about us">Lo que dicen de nosotros</h2>
+        <p data-en="What guests say on Ibiza Spotlight.">Lo que dicen los clientes en Ibiza Spotlight.</p>
+      </div>
+      <div class="rating reveal">
+        <span class="num">4.8</span>
+        <div><span class="stars">★★★★★</span><small>163 reseñas en Ibiza Spotlight</small></div>
+        <span class="g"><svg width="18" height="18" viewBox="0 0 24 24" fill="#ffd166"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.7 1.5 6.8L12 17l-6.1 3.5 1.5-6.8L2.2 9l6.9-.7Z"/></svg> Ibiza Spotlight</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== UBICACIÓN Y CONTACTO ====== -->
+  <section class="visit" id="visita">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-en="Find us">Dónde estamos</span>
+        <h2 data-en="Come visit us or book a home visit">Ven a vernos o pide cita a domicilio</h2>
+      </div>
+      <div class="grid">
+        <iframe class="reveal" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Terysol%20Massage%20%26%20Wellbeing%20Center%2C%20San%20Antonio%2C%20Ibiza&output=embed" title="Mapa"></iframe>
+        <div class="info reveal">
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b data-en="Address">Dirección</b>San Antonio (Sant Antoni de Portmany), Ibiza</div></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b data-en="Hours">Horario</b><span data-en="Monday to Sunday, 11:00-20:00">Lunes a domingo, 11:00-20:00</span></div></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2Z"/></svg><div><b data-en="Phone &amp; WhatsApp">Teléfono y WhatsApp</b><a href="tel:+34603211130">+34 603 211 130</a></div></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><b>Instagram</b><a href="https://www.instagram.com/terysolmassageibiza/" target="_blank" rel="noopener">@terysolmassageibiza</a></div></div>
+          <div class="actions">
+            <a class="btn btn-wa" href="https://wa.me/34603211130"><span data-en="WhatsApp">WhatsApp</span></a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Terysol%20Massage%20%26%20Wellbeing%20Center%2C%20San%20Antonio%2C%20Ibiza" target="_blank" rel="noopener" data-en="Open in Google Maps">Abrir en Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CTA FINAL ====== -->
+  <section class="cta">
+    <div class="wrap reveal">
+      <h2 data-en="Shall we book your session?">¿Reservamos tu sesión?</h2>
+      <p data-en="Message us on WhatsApp and we'll tell you what's free today or whenever suits you, at the centre or wherever you are.">Escríbenos por WhatsApp y te decimos disponibilidad para hoy o para cuando prefieras, en el centro o donde estés.</p>
+      <a class="btn btn-primary" href="https://wa.me/34603211130" data-en="Book on WhatsApp">Reserva por WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© <span id="y"></span> Terysol Massage &amp; Wellbeing Center · San Antonio, Ibiza</span>
+    <span class="made" data-en="Sample website by Janos Buzas — janosbuzasibz@gmail.com. Photos are placeholders until we add yours.">Web de muestra creada por <a href="mailto:janosbuzasibz@gmail.com">Janos Buzas</a> · janosbuzasibz@gmail.com · Las fotos son de muestra hasta poner las tuyas.</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/34603211130" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4.1c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg></a>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  // Idioma ES/EN: cada elemento con data-en guarda su texto ES original en data-es
+  function setLang(l){
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-en]').forEach(el=>{
+      if(!el.dataset.es) el.dataset.es = el.textContent;
+      el.textContent = l==='en' ? el.dataset.en : el.dataset.es;
+    });
+    document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on', b.textContent.trim().toLowerCase()===l));
+  }
+  // Aparición suave al hacer scroll
+  const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+<script>
+  // Contador de visitas de la demo (no cuenta con ?qa=1 ni en local)
+  (function(){try{if(/[?&]qa=1/.test(location.search)||location.protocol==='file:')return;var p=location.pathname.split('/').filter(Boolean);var s=p.pop()||'';if(/\.html?$/i.test(s)){s=s.replace(/\.html?$/i,'');if(s==='index')s=p.pop()||''}if(!s)return;var u='https://ghxxewwziqaccbxmtskj.supabase.co/functions/v1/demo/'+encodeURIComponent(s)+'/hit?r='+encodeURIComponent(document.referrer||'')+'&t='+Date.now();if(navigator.sendBeacon){navigator.sendBeacon(u)}else{fetch(u,{mode:'no-cors',keepalive:true}).catch(function(){})}}catch(e){}})();
+</script>
+</body>
+</html>
